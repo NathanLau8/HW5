@@ -1,0 +1,44 @@
+---
+title: "HW5 - Write-Up"
+format: html
+editor: visual
+---
+
+## HW5
+
+Step 1 for Tuesday
+- Sketch a diagram
+
+## Inputs and Outputs
+Input: \n
+metal ore (MT)
+
+Outputs: \n
+cost of electricity ($/kWh)
+production rate (%)
+collection rate (%)
+recycling rate (%)
+time of day
+month
+metal type
+
+## Module 1 - Metal Production
+Inputs: metal ore (MT), recycled metal (MT)
+Parameters: production rate (%)
+Output: primary metal (MT)
+
+metal ore * production rate = primary metal
+recycled metal * production rate = primary metal
+
+```{r}
+1 + 1
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
